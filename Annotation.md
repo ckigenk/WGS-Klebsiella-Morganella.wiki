@@ -1,6 +1,7 @@
 ```
 prokka --cpus 4 --prefix Kleb --kingdom Bacteria --locustag Kleb assembly.fasta
 ```
+<pre>
 .
 ├── Kleb.err
 ├── Kleb.faa
@@ -14,7 +15,7 @@ prokka --cpus 4 --prefix Kleb --kingdom Bacteria --locustag Kleb assembly.fasta
 ├── Kleb.tbl
 ├── Kleb.tsv
 └── Kleb.txt
-
+</pre>
 Number of predicted proteins
 ```
 grep  '>' Kleb.faa | wc -l
